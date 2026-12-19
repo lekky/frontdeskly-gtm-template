@@ -1,0 +1,5 @@
+homepage: "https://frontdeskly.com"
+documentation: "https://github.com/lekky/frontdeskly-gtm-template#readme"
+versions:
+  - sha: 4ef10ded1a8d43ddf1b1c8a5e95d5c138bfee811
+    changeNotes: Initial release.
